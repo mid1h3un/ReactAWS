@@ -1,0 +1,143 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f9;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Header */
+.header {
+  background: #004080;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+
+.header .logo {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.header .datetime {
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+.title {
+  flex: 1;
+  text-align: center;
+  font-size: 20px;
+}
+
+/* Body */
+.body {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  background: #222;
+  color: white;
+  width: 200px;
+  transition: width 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.sidebar.closed {
+  width: 60px;
+}
+
+.sidebar-btn {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 10px 0;
+  padding: 8px;
+  width: 100%;
+  text-align: center;
+  border-radius: 5px;
+}
+
+.sidebar-btn:hover {
+  background: #444;
+}
+
+.toggle-btn {
+  background: orange;
+  border: none;
+  padding: 5px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.orange-btn {
+  background: orange;
+  border: none;
+  padding: 10px 15px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+/* Tank styles */
+.tank-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.tank {
+  width: 80px;
+  height: 200px;
+  border: 2px solid #333;
+  border-radius: 5px;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: #e0e0e0;
+}
+
+.tank-fill {
+  width: 100%;
+  border-radius: 3px;
+  transition: height 0.5s, background-color 0.5s;
+}
+
+.tank-label {
+  position: absolute;
+  top: 5px;
+  font-weight: bold;
+  color: #000;
+}
+
+.delete-tank-btn {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
